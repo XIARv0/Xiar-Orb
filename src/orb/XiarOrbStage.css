@@ -1,0 +1,28 @@
+.xiar-scene {
+  position: absolute;
+  inset: 0;
+}
+.xiar-zoom {
+  position: absolute;
+  right: var(--space-3);
+  bottom: var(--space-3);
+  z-index: 2;
+  display: flex;
+  gap: var(--space-1);
+}
+.xiar-zoom-button {
+  display: grid;
+  place-items: center;
+  width: var(--space-6);
+  height: var(--space-6);
+  padding: 0;
+  border: var(--border-hair) solid var(--scene-line);
+  border-radius: var(--radius-sm);
+  background: var(--scene-glass);
+  color: var(--scene-ink);
+  cursor: pointer;
+}
+.xiar-zoom-button:hover {
+  border-color: var(--neon-gold);
+  color: var(--neon-gold);
+}

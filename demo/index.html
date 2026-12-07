@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>XIAR Orb</title>
+<style>
+  html, body { margin: 0; height: 100%; background: var(--orb-stage-bg, #05060d); color: #f4f0ff; font-family: system-ui, sans-serif; overflow: hidden; }
+  #orb { position: fixed; inset: 0; }
+  #bar { position: fixed; left: 16px; bottom: 16px; z-index: 5; display: flex; gap: 8px; align-items: center; }
+  #bar button { padding: 8px 14px; border-radius: 8px; border: 1px solid #ff69b4; background: rgba(20,10,40,.7); color: #ffd3f3; cursor: pointer; font-size: 14px; }
+  #bar button:hover { background: rgba(255,20,147,.25); }
+  #hint { font-size: 12px; opacity: .6; }
+</style>
+</head>
+<body>
+<div id="orb"></div>
+<div id="bar">
+  <button id="pick" type="button">Play an audio file</button>
+  <button id="stop" type="button">Stop</button>
+  <span id="hint">or drop an audio file anywhere · scroll to zoom · move the mouse and the eye follows</span>
+  <input id="file" type="file" accept="audio/*" hidden />
+</div>
+<script type="module" src="./main.ts"></script>
+</body>
+</html>

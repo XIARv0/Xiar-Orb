@@ -1,0 +1,100 @@
+/* Hosts for the 3D scenes. Each scene mounts its own canvas inside one of these. */
+.scene-host {
+  position: absolute;
+  inset: 0;
+}
+
+/* Fixed full-window backdrop behind every Mission Control panel, faded toward the edges. */
+.scene-warp {
+  position: fixed;
+  z-index: 0;
+  pointer-events: none;
+  opacity: var(--scene-warp-opacity);
+  mask-image: radial-gradient(ellipse at 50% 40%, var(--scene-mask-opaque) 25%, transparent 85%);
+}
+
+/* On an ordinary panel the backdrop sits behind everything, so it makes no stacking context that would trap the panel's pop-ups. */
+.scene-warp--behind {
+  z-index: -1;
+}
+
+/* Panel scenes fill their whole card, edge to edge, behind any content the card holds. */
+.scene-constellation,
+.scene-skyline {
+  z-index: 0;
+}
+
+/* The banner at the top of an Axiom tab: a scene behind a title and some words. */
+.scene-banner {
+  position: relative;
+  overflow: hidden;
+  min-height: var(--scene-banner-min);
+  border: var(--border-hair) solid var(--mc-signal-border);
+  border-radius: var(--radius-lg);
+  background: var(--scene-bg);
+  color: var(--scene-ink);
+}
+
+.scene-banner-body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  max-width: 60%;
+}
+
+.scene-banner-eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--scene-mute);
+}
+
+.scene-banner-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  line-height: 1.1;
+}
+
+.scene-banner-text {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--scene-mute);
+}
+
+/* A card or panel that has a scene behind its content. */
+.has-scene {
+  position: relative;
+  overflow: hidden;
+  background: var(--scene-bg);
+}
+
+.has-scene > :not(.scene-host) {
+  position: relative;
+  z-index: 1;
+}
+
+.has-scene .ax-note,
+.has-scene .ax-item-meta,
+.has-scene .ax-card-title {
+  color: var(--scene-ink);
+}
+
+@media (max-width: 720px) {
+  .scene-banner-body {
+    max-width: 100%;
+  }
+}
+
+.scene-logo {
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.scene-logo:active {
+  cursor: grabbing;
+}

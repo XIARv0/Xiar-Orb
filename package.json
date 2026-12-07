@@ -1,0 +1,38 @@
+{
+  "name": "xiar-orb",
+  "version": "1.0.0",
+  "description": "The animated XIAR orb: a voice-reactive 3D glass orb with a circuit skin, HUD rings and an eye that follows the mouse (three.js).",
+  "type": "module",
+  "main": "./lib/xiar-orb.js",
+  "module": "./lib/xiar-orb.js",
+  "files": [
+    "lib",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite --config vite.demo.config.ts",
+    "build": "vite build --config vite.lib.config.ts && vite build --config vite.demo.config.ts"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "three": ">=0.170.0"
+  },
+  "dependencies": {
+    "wawa-lipsync": "0.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.170.0",
+    "typescript": "~5.7.0",
+    "vite": "^6.0.0",
+    "vite-plugin-singlefile": "^2.0.3"
+  },
+  "license": "Apache-2.0"
+}
