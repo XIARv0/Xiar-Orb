@@ -1,5 +1,7 @@
 # XIAR Orb
 
+![The XIAR Orb demo: a glass orb with a red eye and gold HUD rings floating in a particle field](docs/screenshot.png)
+
 The animated XIAR orb: a 3D glass orb with a circuit skin, streams of 0s and 1s, a glowing eye that follows your mouse, two turning HUD rings, and ripples and a shockwave that react to voice. It sits in its own particle and nebula scene. Built with three.js.
 
 Copyright (c) 2026 Donald Nadeau Jr. (SyberShot). From the XIAR V0 project. Licensed under the [Apache License 2.0](LICENSE).
